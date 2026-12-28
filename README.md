@@ -5,4 +5,4 @@ What I fixed: Google Drive mount hiccup, and a tab separated .csv file requiring
 
 Key chart: log1p_distribution.png showing a heavy spike near zero and a right skewed tail.
 
-Honest limitation: Exploration only—no sample group labels yet, so no classifier or prediction claims.
+Honest limitation: Exploration only no sample group labels yet, so no classifier or prediction claims.
