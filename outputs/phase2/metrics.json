@@ -1,1 +1,21 @@
-
+{
+  "dataset": "GSE232950",
+  "counts_file": "GSE232950_merged_gene_counts.txt.gz",
+  "samples_total": 12,
+  "replicates_per_group": 3,
+  "cv_folds": 3,
+  "model": "LogisticRegression (StandardScaler pipeline)",
+  "macro_f1_mean": 0.778,
+  "macro_f1_std": 0.157,
+  "oof_classification_report_accuracy": 0.83,
+  "oof_classification_report_macro_avg": 0.83,
+  "dummy_most_frequent_macro_f1": 0.100,
+  "shuffled_label_macro_f1": 0.111,
+  "confusion_matrix_notes": {
+    "wild_type": "3/3 correct",
+    "park": "3/3 correct",
+    "sting": "2/3 correct, 1 misclassified as double_mutant",
+    "double_mutant": "2/3 correct, 1 misclassified as sting"
+  },
+  "artifact": "phase2_oof_confusion_matrix.png"
+}
