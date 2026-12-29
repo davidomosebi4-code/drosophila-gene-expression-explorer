@@ -6,3 +6,11 @@ What I fixed: Google Drive mount hiccup, and a tab separated .csv file requiring
 Key chart: log1p_distribution.png showing a heavy spike near zero and a right skewed tail.
 
 Honest limitation: Exploration only no sample group labels yet, so no classifier or prediction claims.
+
+
+## Phase 2 Baseline (`GSE232950`)
+
+* Summary: [outputs/phase2/summary.md](outputs/phase2/summary.md)
+* Metrics: [outputs/phase2/metrics.json](outputs/phase2/metrics.json)
+* Confusion matrix: ![Phase 2 OOF Confusion Matrix](outputs/phase2/phase2_oof_confusion_matrix.png)
+* Note: 3 fold CV macro F1 is `0.778 +/- 0.157` (vs. `0.100` dummy and `0.111` shuffled), while the pooled out of fold report in `02_geo_baseline_predictor.ipynb` reads `0.83`. Small sample size (`n = 12`, `p >> n`) with a symmetric `sting` / `double_mutant` swap means this is a pipeline and alignment check, not a validated classifier.
